@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="assets/banner.png" width="100%" alt="my pixel characters" />
-</p>
 
 <h2 align="center">hey, i'm lawrence 👋</h2>
 <p align="center"><code>IT student @ PUP · frontend, networks, video</code></p>
