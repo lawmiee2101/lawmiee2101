@@ -9,7 +9,7 @@
   <img src="assets/b_ojt.png" height="30" alt="open to OJT" />
 </p>
 
-i make frontend stuff, mess around with network topologies in packet tracer, and edit videos for Cisco NetConnect PUP.
+i write code not tragedies.
 
 ### 📌 stuff i've worked on
 
