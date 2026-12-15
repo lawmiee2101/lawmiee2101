@@ -11,8 +11,6 @@
 
 i make frontend stuff, mess around with network topologies in packet tracer, and edit videos for Cisco NetConnect PUP.
 
-the characters up top are mine too, i draw pixel art when i'm not coding.
-
 ### 📌 stuff i've worked on
 
 <p>
