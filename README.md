@@ -9,7 +9,7 @@
   <img src="assets/b_ojt.png" height="30" alt="open to OJT" />
 </p>
 
-i write code not tragedies.
+i write code not tragedies. (patd reference)
 
 ### 📌 stuff i've worked on
 
